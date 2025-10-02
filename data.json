@@ -1,0 +1,398 @@
+{
+  "UZ": {
+    "Restoranlar": [
+      {
+        "name": "Oqtepa Lavash",
+        "desc": "Mazali lavash va fastfood taomlari",
+        "time": "09:00 - 23:00, har kuni",
+        "address": "Andijon, Bobur shoh ko'chasi",
+        "lat": 40.782,
+        "lon": 72.344
+      },
+      {
+        "name": "Burger House",
+        "desc": "Amerika uslubidagi burgerlar",
+        "time": "10:00 - 22:00, Dush - Yak",
+        "address": "Andijon, Mustaqillik maydoni",
+        "lat": 40.789,
+        "lon": 72.351
+      },
+      {
+        "name": "Milliy Taomlar",
+        "desc": "Palov, shashlik va milliy taomlar",
+        "time": "08:00 - 23:00, har kuni",
+        "address": "Andijon, Amir Temur ko'chasi",
+        "lat": 40.781,
+        "lon": 72.349
+      }
+    ],
+    "Fast Food": [
+      {
+        "name": "KFC",
+        "desc": "Dunyo bo‘yicha mashhur tovuq qanotlari",
+        "time": "10:00 - 23:00",
+        "address": "Andijon, Universitet yo‘li",
+        "lat": 40.792,
+        "lon": 72.366
+      },
+      {
+        "name": "Pizza Hut",
+        "desc": "Mazali pitssalar va ichimliklar",
+        "time": "11:00 - 22:00",
+        "address": "Andijon, Bog‘ishamol",
+        "lat": 40.795,
+        "lon": 72.368
+      },
+      {
+        "name": "Subway",
+        "desc": "Sog‘lom sendvichlar va salatlar",
+        "time": "09:00 - 21:00",
+        "address": "Andijon, Sho‘robozor",
+        "lat": 40.780,
+        "lon": 72.350
+      }
+    ],
+    "Turk taomlari": [
+      {
+        "name": "Istanbul Kebab",
+        "desc": "Turkcha kabob va donerlar",
+        "time": "09:00 - 23:00",
+        "address": "Andijon, Navro‘z ko‘chasi",
+        "lat": 40.798,
+        "lon": 72.370
+      },
+      {
+        "name": "Ankara Lokanta",
+        "desc": "An’anaviy turk taomlari va shirinliklari",
+        "time": "10:00 - 22:00",
+        "address": "Andijon, Paxtaobod yo‘li",
+        "lat": 40.800,
+        "lon": 72.372
+      },
+      {
+        "name": "Sultan Sofrasi",
+        "desc": "Sultoncha dasturxon va kaboblar",
+        "time": "11:00 - 23:00",
+        "address": "Andijon, Bobur xiyoboni",
+        "lat": 40.803,
+        "lon": 72.375
+      }
+    ],
+    "Yevropa taomlari": [
+      {
+        "name": "Italia Cafe",
+        "desc": "Pasta va italiyacha pitssalar",
+        "time": "09:00 - 22:00",
+        "address": "Andijon, Gagarin ko‘chasi",
+        "lat": 40.805,
+        "lon": 72.378
+      },
+      {
+        "name": "French Bistro",
+        "desc": "Fransuz nonushtalari va taomlari",
+        "time": "08:00 - 20:00",
+        "address": "Andijon, Mustaqillik ko‘chasi",
+        "lat": 40.807,
+        "lon": 72.380
+      },
+      {
+        "name": "Berlin Cafe",
+        "desc": "Nemis kolbasalari va kofelari",
+        "time": "10:00 - 21:00",
+        "address": "Andijon, Bog‘ ko‘chasi",
+        "lat": 40.809,
+        "lon": 72.383
+      }
+    ],
+    "Shirinliklar": [
+      {
+        "name": "Sweet House",
+        "desc": "Shirinliklar va tortlar uyi",
+        "time": "09:00 - 22:00",
+        "address": "Andijon, Asaka yo‘li",
+        "lat": 40.811,
+        "lon": 72.386
+      },
+      {
+        "name": "ChocoLand",
+        "desc": "Shokoladli desertlar va pirojnoylar",
+        "time": "10:00 - 21:00",
+        "address": "Andijon, Bobur ko‘chasi",
+        "lat": 40.813,
+        "lon": 72.388
+      },
+      {
+        "name": "Ice Dream",
+        "desc": "Turli xil muzqaymoqlar",
+        "time": "11:00 - 23:00",
+        "address": "Andijon, Cho‘lpon xiyoboni",
+        "lat": 40.815,
+        "lon": 72.390
+      }
+    ]
+  },
+  "RU": {
+    "Рестораны": [
+      {
+        "name": "Oqtepa Lavash",
+        "desc": "Вкусная шаурма и фастфуд блюда",
+        "time": "09:00 - 23:00, каждый день",
+        "address": "Андижан, улица Бобур",
+        "lat": 40.782,
+        "lon": 72.344
+      },
+      {
+        "name": "Burger House",
+        "desc": "Бургеры в американском стиле",
+        "time": "10:00 - 22:00, Пн - Вс",
+        "address": "Андижан, площадь Мустакиллик",
+        "lat": 40.789,
+        "lon": 72.351
+      },
+      {
+        "name": "Milliy Taomlar",
+        "desc": "Плов, шашлык и национальные блюда",
+        "time": "08:00 - 23:00, каждый день",
+        "address": "Андижан, улица Амира Темура",
+        "lat": 40.781,
+        "lon": 72.349
+      }
+    ],
+    "Фастфуд": [
+      {
+        "name": "KFC",
+        "desc": "Знаменит крылышками по всему миру",
+        "time": "10:00 - 23:00",
+        "address": "Андижан, улица Университет",
+        "lat": 40.792,
+        "lon": 72.366
+      },
+      {
+        "name": "Pizza Hut",
+        "desc": "Вкусные пиццы и напитки",
+        "time": "11:00 - 22:00",
+        "address": "Андижан, Богишамол",
+        "lat": 40.795,
+        "lon": 72.368
+      },
+      {
+        "name": "Subway",
+        "desc": "Полезные сэндвичи и салаты",
+        "time": "09:00 - 21:00",
+        "address": "Андижан, Шуробозор",
+        "lat": 40.780,
+        "lon": 72.350
+      }
+    ],
+    "Турецкая кухня": [
+      {
+        "name": "Istanbul Kebab",
+        "desc": "Турецкие кебабы и донеры",
+        "time": "09:00 - 23:00",
+        "address": "Андижан, улица Навруз",
+        "lat": 40.798,
+        "lon": 72.370
+      },
+      {
+        "name": "Ankara Lokanta",
+        "desc": "Традиционные турецкие блюда и сладости",
+        "time": "10:00 - 22:00",
+        "address": "Андижан, Пахтаабад",
+        "lat": 40.800,
+        "lon": 72.372
+      },
+      {
+        "name": "Sultan Sofrasi",
+        "desc": "Султанский стол и кебабы",
+        "time": "11:00 - 23:00",
+        "address": "Андижан, Бобур хиёбони",
+        "lat": 40.803,
+        "lon": 72.375
+      }
+    ],
+    "Европейская кухня": [
+      {
+        "name": "Italia Cafe",
+        "desc": "Паста и итальянские пиццы",
+        "time": "09:00 - 22:00",
+        "address": "Андижан, улица Гагарина",
+        "lat": 40.805,
+        "lon": 72.378
+      },
+      {
+        "name": "French Bistro",
+        "desc": "Французские завтраки и блюда",
+        "time": "08:00 - 20:00",
+        "address": "Андижан, улица Мустакиллик",
+        "lat": 40.807,
+        "lon": 72.380
+      },
+      {
+        "name": "Berlin Cafe",
+        "desc": "Немецкие колбасы и кофе",
+        "time": "10:00 - 21:00",
+        "address": "Андижан, улица Бог",
+        "lat": 40.809,
+        "lon": 72.383
+      }
+    ],
+    "Десерты": [
+      {
+        "name": "Sweet House",
+        "desc": "Дом сладостей и тортов",
+        "time": "09:00 - 22:00",
+        "address": "Андижан, Асака",
+        "lat": 40.811,
+        "lon": 72.386
+      },
+      {
+        "name": "ChocoLand",
+        "desc": "Шоколадные десерты и пирожные",
+        "time": "10:00 - 21:00",
+        "address": "Андижан, улица Бобур",
+        "lat": 40.813,
+        "lon": 72.388
+      },
+      {
+        "name": "Ice Dream",
+        "desc": "Разные виды мороженого",
+        "time": "11:00 - 23:00",
+        "address": "Андижан, Чулпон",
+        "lat": 40.815,
+        "lon": 72.390
+      }
+    ]
+  },
+  "ENG": {
+    "Restaurants": [
+      {
+        "name": "Oqtepa Lavash",
+        "desc": "Delicious shawarma and fastfood meals",
+        "time": "09:00 - 23:00, daily",
+        "address": "Andijan, Bobur street",
+        "lat": 40.782,
+        "lon": 72.344
+      },
+      {
+        "name": "Burger House",
+        "desc": "American style burgers",
+        "time": "10:00 - 22:00, Mon - Sun",
+        "address": "Andijan, Mustaqillik square",
+        "lat": 40.789,
+        "lon": 72.351
+      },
+      {
+        "name": "Milliy Taomlar",
+        "desc": "Pilaf, kebab and national dishes",
+        "time": "08:00 - 23:00, daily",
+        "address": "Andijan, Amir Temur street",
+        "lat": 40.781,
+        "lon": 72.349
+      }
+    ],
+    "Fast Food": [
+      {
+        "name": "KFC",
+        "desc": "Famous for chicken wings worldwide",
+        "time": "10:00 - 23:00",
+        "address": "Andijan, Universitet street",
+        "lat": 40.792,
+        "lon": 72.366
+      },
+      {
+        "name": "Pizza Hut",
+        "desc": "Delicious pizzas and drinks",
+        "time": "11:00 - 22:00",
+        "address": "Andijan, Bogishamol",
+        "lat": 40.795,
+        "lon": 72.368
+      },
+      {
+        "name": "Subway",
+        "desc": "Healthy sandwiches and salads",
+        "time": "09:00 - 21:00",
+        "address": "Andijan, Shurobozor",
+        "lat": 40.780,
+        "lon": 72.350
+      }
+    ],
+    "Turkish cuisine": [
+      {
+        "name": "Istanbul Kebab",
+        "desc": "Turkish kebabs and doners",
+        "time": "09:00 - 23:00",
+        "address": "Andijan, Navruz street",
+        "lat": 40.798,
+        "lon": 72.370
+      },
+      {
+        "name": "Ankara Lokanta",
+        "desc": "Traditional Turkish dishes and sweets",
+        "time": "10:00 - 22:00",
+        "address": "Andijan, Paxtaobod",
+        "lat": 40.800,
+        "lon": 72.372
+      },
+      {
+        "name": "Sultan Sofrasi",
+        "desc": "Royal table and kebabs",
+        "time": "11:00 - 23:00",
+        "address": "Andijan, Bobur avenue",
+        "lat": 40.803,
+        "lon": 72.375
+      }
+    ],
+    "European cuisine": [
+      {
+        "name": "Italia Cafe",
+        "desc": "Pasta and Italian pizzas",
+        "time": "09:00 - 22:00",
+        "address": "Andijan, Gagarin street",
+        "lat": 40.805,
+        "lon": 72.378
+      },
+      {
+        "name": "French Bistro",
+        "desc": "French breakfasts and meals",
+        "time": "08:00 - 20:00",
+        "address": "Andijan, Mustaqillik street",
+        "lat": 40.807,
+        "lon": 72.380
+      },
+      {
+        "name": "Berlin Cafe",
+        "desc": "German sausages and coffee",
+        "time": "10:00 - 21:00",
+        "address": "Andijan, Bog street",
+        "lat": 40.809,
+        "lon": 72.383
+      }
+    ],
+    "Desserts": [
+      {
+        "name": "Sweet House",
+        "desc": "House of sweets and cakes",
+        "time": "09:00 - 22:00",
+        "address": "Andijan, Asaka",
+        "lat": 40.811,
+        "lon": 72.386
+      },
+      {
+        "name": "ChocoLand",
+        "desc": "Chocolate desserts and cakes",
+        "time": "10:00 - 21:00",
+        "address": "Andijan, Bobur street",
+        "lat": 40.813,
+        "lon": 72.388
+      },
+      {
+        "name": "Ice Dream",
+        "desc": "Various types of ice cream",
+        "time": "11:00 - 23:00",
+        "address": "Andijan, Cholpon park",
+        "lat": 40.815,
+        "lon": 72.390
+      }
+    ]
+  }
+}

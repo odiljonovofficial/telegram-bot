@@ -1,0 +1,26 @@
+{
+  "UZ": {
+    "choose_lang": "Assalomu alaykum! Tilni tanlang 👇",
+    "choose_category": "Kategoriyani tanlang 👇",
+    "choose_restaurant": "{category} — tanlang 👇",
+    "no_data": "Bu kategoriya bo'yicha joylar yo'q.",
+    "back": "🔙 Orqaga",
+    "bot_link": "🔗 Bizning bot: {bot}"
+  },
+  "RU": {
+    "choose_lang": "Здравствуйте! Выберите язык 👇",
+    "choose_category": "Выберите категорию 👇",
+    "choose_restaurant": "{category} — выберите 👇",
+    "no_data": "В этой категории нет заведений.",
+    "back": "🔙 Назад",
+    "bot_link": "🔗 Наш бот: {bot}"
+  },
+  "ENG": {
+    "choose_lang": "Hello! Please choose a language 👇",
+    "choose_category": "Choose a category 👇",
+    "choose_restaurant": "{category} — choose 👇",
+    "no_data": "No places available in this category.",
+    "back": "🔙 Back",
+    "bot_link": "🔗 Our bot: {bot}"
+  }
+}
